@@ -1,9 +1,9 @@
 # core/reasoning_orchestrator.py
-from chains.rag_chain import RAGChain
-from chains.summary_chain import SummaryChain
-from chains.reporting_chain import ReportingChain
-from utils.logger import get_logger
-from utils.monitoring import TOP_5_METRICS
+from src.chains.rag_chain import RAGChain
+from src.chains.summary_chain import SummaryChain
+from src.chains.reporting_chain import ReportingChain
+from observability.logger import get_logger
+from observability.monitoring import TOP_5_METRICS
 
 # ====== CENTRAL BRAIN FOR SELECTING AND RUNNING CHAINS ======
 class ReasoningOrchestrator:

@@ -1,7 +1,7 @@
 # core/reasoning_orchestrator.py
-from chains.rag_chain import RAGChain
-from chains.summary_chain import SummaryChain
-from chains.reporting_chain import ReportingChain
+from src.chains.rag_chain import RAGChain
+from src.chains.summary_chain import SummaryChain
+from src.chains.reporting_chain import ReportingChain
 
 # ====== REASONING ORCHESTRATOR ======
 class ReasoningOrchestrator:
