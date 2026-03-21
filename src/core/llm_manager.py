@@ -2,7 +2,7 @@
 import os
 import time
 from typing import Dict, Optional, List
-from utils.logger import get_logger
+from observability.logger import get_logger
 from .llm_interface import LLMInterface
 
 # ====== LOGGING ======
